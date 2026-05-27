@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 9.8,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 2000000,
+    "image": "https://i.ibb.co.com/rG2t0LkX/download-3.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 9.5,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 1800000,
+    "image": "https://i.ibb.co.com/MkxJVybR/image.png"
+  },
+  {
+    "id": 3,
+    "name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper-Batsman",
+    "rating": 9.4,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 1700000,
+    "image": "https://www.surfindia.com/celebrities/images/celebrities/Mushfiqur-Rahim.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Mahmudullah",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 9.2,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/DPfDcY1d/image.webp"
+  },
+  {
+    "id": 5,
+    "name": "Liton Das",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper-Batsman",
+    "rating": 9.1,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 1400000,
+    "image": "https://i.ibb.co.com/GQcF1BXm/Liton-Das-2.webp"
+  },
+  {
+    "id": 6,
+    "name": "Soumya Sarkar",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 8.9,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 1200000,
+    "image": "https://i.ibb.co.com/8DQJVqBg/296681.webp"
+  },
+  {
+    "id": 7,
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 9.3,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 1600000,
+    "image": "https://i.ibb.co.com/nsqC6L26/mustafizur-rahman-1002-ap.webp"
+  },
+  {
+    "id": 8,
+    "name": "Taskin Ahmed",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 9.0,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 1300000,
+    "image": "https://i.ibb.co.com/V0sgjQV5/dubai-united-arab-emirates-taskin-ahmed-of-bangladesh-poses-for-a-portrait-during-the-icc.webp"
+  },
+  {
+    "id": 9,
+    "name": "Mehidy Hasan Miraz",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 9.2,
+    "battingStyle": "Right-Hand-Bat",
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/C569g5M0/dubai-united-arab-emirates-mehidy-hasan-miraz-of-bangladesh-poses-for-a-portrait-during-the.webp"
+  },
+  {
+    "id": 10,
+    "name": "Najmul Hossain Shanto",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 8.8,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 1100000,
+    "image": "https://i.ibb.co.com/gLKWY71G/guwahati-india-najmul-hossain-shanto-of-bangladesh-poses-for-a-portrait-ahead-of-the-icc-mens.webp"
+  },
+  {
+    "id": 11,
+    "name": "Shoriful Islam",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 8.7,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 1000000,
+    "image": "https://i.ibb.co.com/zW02qfrf/dunedin-new-zealand-shoriful-islam-of-bangladesh-celebrates-after-dismissing-henry-nicholls.webp"
+  },
+  {
+    "id": 12,
+    "name": "Afif Hossain",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 8.9,
+    "battingStyle": "Left-Hand-Bat",
+    "price": 1200000,
+    "image": "https://i.ibb.co.com/1Gr75dtQ/Cricket-news-2024-06-21-T162805-216-jpg.webp"
+  }
+]

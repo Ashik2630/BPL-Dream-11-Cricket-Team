@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-dark: #0B0F19;
+  --color-neon-lime: #CCFF00;
+  --color-royal-gold: #FFD700;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cyber-dark);
+    color: white;
+    font-family: 'Inter', sans-serif;
+  }
+}
